@@ -97,14 +97,14 @@ var Profile = Engineer{
       <sub>Industry Partnership · Nov 2025 - Jan 2026 · Backend, Cloud &amp; AI Engineer</sub><br /><br />
       Production-ready Go backend integrating Gemini API for internal enterprise workflows and external services, backed by optimized MongoDB storage and cloud-native GCP deployment.<br /><br />
       <code>Go</code> <code>Gemini API</code> <code>MongoDB</code> <code>GCP</code><br />
-      <a href="[REPO_PT_POS_AI]">Inspect Repository →</a>
+      <a href="https://github.com/goposind">Inspect Repository →</a>
     </td>
     <td width="50%" valign="top">
       <strong>ACF EduHub LMS &amp; WebAR — Anak Ceria Foundation</strong><br />
       <sub>Internship · Sep 2026 - Jan 2027 · Full Stack Web Developer Intern</sub><br /><br />
       Reward-Risk-Pace gamification module (XP, levels, badges) for PKBM Sekolah Daya Setara LMS, plus MindAR.js &amp; <code>@google/model-viewer</code> WebAR with cross-device benchmarking.<br /><br />
       <code>LMS</code> <code>Gamification</code> <code>MindAR.js</code> <code>WebAR</code><br />
-      <a href="[REPO_ACF_EDUHUB]">Inspect Repository →</a>
+      <a href="https://github.com/Sam9100/Magang_ACF">Inspect Repository →</a>
     </td>
   </tr>
   <tr>
@@ -113,14 +113,14 @@ var Profile = Engineer{
       <sub>Academic Project · Backend &amp; Cloud Developer</sub><br /><br />
       Automated high school attendance via WhatsApp Bot interface with precision Longitude/Latitude geofencing, submission time-window controls, and real-time GCP hosting.<br /><br />
       <code>Go</code> <code>WhatsApp Bot</code> <code>Geofencing</code> <code>GCP</code><br />
-      <a href="[REPO_GEOFENCING_ATTENDANCE]">Inspect Repository →</a>
+      <a href="https://github.com/presensi">Inspect Repository →</a>
     </td>
     <td width="50%" valign="top">
       <strong>Web PDF Merger &amp; Document Tool</strong><br />
       <sub>Academic Project · Full Stack Developer</sub><br /><br />
       Web-based PDF compilation utility with a performance-tuned document processing engine built to execute unlimited PDF file merges reliably.<br /><br />
       <code>Go</code> <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code><br />
-      <a href="[REPO_PDF_MERGER]">Inspect Repository →</a>
+      <a href="https://github.com/pdfmulbi">Inspect Repository →</a>
     </td>
   </tr>
   <tr>
@@ -129,14 +129,14 @@ var Profile = Engineer{
       <sub>Academic Project · Machine Learning Developer</sub><br /><br />
       Python NLP preprocessing pipeline and Logistic Regression classifier evaluating positive, negative, and neutral sentiment trends across public political statements.<br /><br />
       <code>Python</code> <code>Logistic Regression</code> <code>NLP</code> <code>Data Mining</code><br />
-      <a href="[REPO_POLITICAL_SENTIMENT]">Inspect Repository →</a>
+      <a href="https://github.com/gitautami/tugas-besar-datamining-kelompok3">Inspect Repository →</a>
     </td>
     <td width="50%" valign="top">
       <strong>SDLC Simulation &amp; Automated QA</strong><br />
       <sub>Academic Project · Project Manager &amp; QA Tester</sub><br /><br />
       Full-cycle SDLC scope, timeline, and workflow governance paired with comprehensive Katalon Studio automated test suites enforcing strict user requirements.<br /><br />
       <code>SDLC</code> <code>Katalon Studio</code> <code>QA</code> <code>UAT</code><br />
-      <a href="[REPO_SDLC_QA]">Inspect Repository →</a>
+      <a href="https://github.com/Sam9100/sqa26A">Inspect Repository →</a>
     </td>
   </tr>
 </table>
