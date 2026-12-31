@@ -88,7 +88,7 @@ var Profile = Engineer{
 
 ---
 
-### Featured Systems
+### Featured Project
 
 <table>
   <tr>
