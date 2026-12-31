@@ -152,7 +152,7 @@ var Profile = Engineer{
 
 ---
 
-### GitHub Telemetry
+<!-- ### GitHub Telemetry -->
 
 <!--
   NOTE: Public github-readme-stats.vercel.app instances occasionally hit rate limits.
