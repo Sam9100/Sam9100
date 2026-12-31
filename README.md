@@ -159,7 +159,7 @@ var Profile = Engineer{
   If a card fails to load, fork https://github.com/anuraghazra/github-readme-stats,
   deploy your own free Vercel instance, and swap the host URL below.
 -->
-<p align="center">
+<!-- <p align="center">
   <img
     height="168"
     src="https://github-readme-stats.vercel.app/api?username=Sam9100&show_icons=true&hide_border=false&bg_color=00000000&border_color=27272A&title_color=60A5FA&icon_color=06B6D4&text_color=E4E4E7&ring_color=3B82F6"
@@ -177,4 +177,4 @@ var Profile = Engineer{
     src="https://streak-stats.demolab.com?user=Sam9100&background=00000000&border=27272A&stroke=27272A&ring=3B82F6&fire=06B6D4&currStreakNum=F4F4F5&sideNums=F4F4F5&currStreakLabel=60A5FA&sideLabels=A1A1AA&dates=8A8A93"
     alt="Sam9100 GitHub Streak"
   />
-</p>
+</p> -->
