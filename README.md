@@ -3,7 +3,7 @@
 <!-- Dynamic Header Banner (Blue + Cyan Backend Architect Console) -->
 <a href="https://sam9100.github.io" target="_blank" rel="noopener noreferrer">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1100&color=60A5FA&center=true&vCenter=true&width=760&height=52&lines=Hi%2C+I'm+Haitsam+(SmZ)+-+Backend+%26+AI+Software+Engineer;Go+(Golang)+%E2%80%A2+Google+Cloud+Platform+%E2%80%A2+Gemini+API+%E2%80%A2+MongoDB;Building+production+AI+systems%2C+WebAR+LMS+%26+Go+engineering+books"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1100&color=60A5FA&center=true&vCenter=true&width=760&height=52&lines=Hi%2C+I'm+Sam+(SmZ)+-+Backend+%26+AI+Software+Engineer;Go+(Golang)+%E2%80%A2+Google+Cloud+Platform+%E2%80%A2+Gemini+API+%E2%80%A2+MongoDB;Building+production+AI+systems%2C+WebAR+LMS+%26+Go+engineering+books"
     alt="Muhammad Haitsam Izzuddin Azman (SmZ) — Backend & AI Software Engineer"
   />
 </a>
